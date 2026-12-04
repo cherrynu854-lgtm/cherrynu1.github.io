@@ -1,4 +1,4 @@
-<img src="[] alt="RPB Photo" align="right" width="30%"/>
+
 
 # _Cherry Nu_
 > __<br />
